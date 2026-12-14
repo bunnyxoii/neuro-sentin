@@ -18,9 +18,9 @@ Layout mockups (labelled in each picture — not device screenshots):
 
 ![Standing tasks and sound memory](screenshots/05-tasks-sound.png)
 
-## Latest: V26.4
+## Latest: V26.5
 
-Bigger-brain conversation fixes from a live 4B-model test: standing jobs stay in the background, guests hear the cover words (not an invented plan), health facts are never guessed, no claiming physical acts, never promises to remember a voice.
+Description fixes: the in-app Guide is back in number order with a new item covering stop-think-decide, switch awareness and the Pictures / Music / Ask-my-files switches, and the shipped switches-and-features file is fully current through V26.4. One small send-button fix the tests caught. Installs over V26.4, keeps everything.
 
 ## Install
 
