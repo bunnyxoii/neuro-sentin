@@ -40,6 +40,6 @@ Description fixes: the in-app Guide is back in number order with a new item cove
 
 Donate: Cash App $Zoeflapjacks
 
-You can find me Bunny Xoii on Facebook
+Contact: zoeflapjacks@gmail.com
 
 Copyright 2026 Bunny Xii
