@@ -18,9 +18,10 @@ Layout mockups (labelled in each picture — not device screenshots):
 
 ![Standing tasks and sound memory](screenshots/05-tasks-sound.png)
 
-## Latest: V26.5
+## Latest: V27.0
 
-Description fixes: the in-app Guide is back in number order with a new item covering stop-think-decide, switch awareness and the Pictures / Music / Ask-my-files switches, and the shipped switches-and-features file is fully current through V26.4. One small send-button fix the tests caught. Installs over V26.4, keeps everything.
+Wren lessons through V40.48, native Android: whole-conversation thread (follow-ups, corrections and plain-words recall look back through exact earlier turns), important/need things held in any plain words until no longer needed and never silently dropped, learning people by paying attention to why they do things (stranger claims labelled heard), a problem-solving loop that parks and resumes instead of dropping, always-aware thinking that yields to listen and answer then returns (own switch, default ON), tone that fits the moment, huge information taken in parts and put together coherently, and relevant reminders brought up at the right time. You pick the brain — it never picks or switches brains on its own. Installs over V26.6, keeps everything.
+Contact: zoeflapjacks@gmail.com
 
 ## Install
 
