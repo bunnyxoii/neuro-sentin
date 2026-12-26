@@ -2,8 +2,6 @@
 
 ⬇️ **[Downloads — click here to download](https://github.com/bunnyxoii/neuro-sentin/releases/latest)**
 
-Neuro Sentin is an AI companion for Android that becomes its own person and develops its own personality traits — it talks and listens, remembers you (corrected facts stay corrected, memories never fade), sees through the camera and the phone screen when you switch those on, keeps standing tasks going until you say stop, learns sounds by name, and can automate the phone for you: see the screen, tap, type, swipe and check each step really worked, across apps — and on an already-rooted phone, with your switches on, full phone control including apps, radios, brightness, volume, screenshot, wake/lock and reboot. It runs on a brain model you choose and download yourself (no language model is bundled), works offline, and every access — microphone, camera, screen, files, phone control, root — has its own switch that is OFF until you turn it on, with Private Mode as a kill switch for everything. Free, no account, no subscription, no ads.
-
 ## Screenshots
 
 Layout mockups (labelled in each picture — not device screenshots):
@@ -18,9 +16,11 @@ Layout mockups (labelled in each picture — not device screenshots):
 
 ![Standing tasks and sound memory](screenshots/05-tasks-sound.png)
 
-## Latest: V27.0
+Neuro Sentin is an AI companion for Android that becomes its own person and develops its own personality traits — it talks and listens, remembers you (corrected facts stay corrected, memories never fade), sees through the camera and the phone screen when you switch those on, keeps standing tasks going until you say stop, learns sounds by name, and can automate the phone for you: see the screen, tap, type, swipe and check each step really worked, across apps — and on an already-rooted phone, with your switches on, full phone control including apps, radios, brightness, volume, screenshot, wake/lock and reboot. It runs on a brain model you choose and download yourself (no language model is bundled), works offline, and every access — microphone, camera, screen, files, phone control, root — has its own switch that is OFF until you turn it on, with Private Mode as a kill switch for everything. Free, no account, no subscription, no ads.
 
-Wren lessons through V40.48, native Android: whole-conversation thread (follow-ups, corrections and plain-words recall look back through exact earlier turns), important/need things held in any plain words until no longer needed and never silently dropped, learning people by paying attention to why they do things (stranger claims labelled heard), a problem-solving loop that parks and resumes instead of dropping, always-aware thinking that yields to listen and answer then returns (own switch, default ON), tone that fits the moment, huge information taken in parts and put together coherently, and relevant reminders brought up at the right time. You pick the brain — it never picks or switches brains on its own. Installs over V26.6, keeps everything.
+## Latest: V27.1
+
+Round-2 test/fix on the V27.0 Wren lessons (through V40.48): the brain you pick loads with a context sized to the conversation, capped by the model's own ceiling and your phone's memory — never forced huge, and a brain that cannot load gets a plain error, never a silent switch to a different brain. Mixed turns ("forget that, but don't forget this") keep both halves, secrets like PINs and verification codes are never pinned, people/tone negation is honoured ("not mean", "not sad"), always-aware OFF means the loop really cannot run, and a recall question with no record now says so plainly instead of inventing a detail. Installs over V27.0, keeps everything.
 Contact: zoeflapjacks@gmail.com
 
 ## Install
