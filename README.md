@@ -4,7 +4,15 @@
 
 ## Screenshots
 
-Layout mockups (labelled in each picture — not device screenshots):
+Layout renders of the real app screens (labelled in each picture — not device screenshots):
+
+![Main chat window with the full-body avatar beside it](screenshots/chat-avatar.png)
+
+![Switches — every access has its own switch](screenshots/switches-screen.png)
+
+![Models — pick your own brain file, none is bundled](screenshots/models-screen.png)
+
+![Memory — what it remembers about you](screenshots/memory-screen.png)
 
 ![Chat and memory](screenshots/01-chat-memory.png)
 
